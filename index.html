@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Daniel Djidoula | Sytèmes, Réseaux & Sécurité</title>
+     <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body>
+
+    <!-- NAVIGATION -->
+    <nav>
+      <span>Daniel</span>
+      <ul>
+        <li><a href="#hero">Accueil</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- SECTION HERO (page d'accueil) -->
+    <section id="hero">
+  <p class="hero-tag">👋 Bonjour, je suis</p>
+  <h1>Daniel <span class="typed"></span></h1>
+  <p class="hero-sub">Diplômé en Systèmes, Réseaux & Sécurité Informatique</p>
+  <p class="hero-sub">ESGIS, Lomé — Togo</p>
+  <div class="hero-btns">
+    <a href="#projets" class="btn-primary">Voir mes projets</a>
+    <a href="#contact" class="btn-outline">Me contacter</a>
+  </div>
+  <!-- Réseaux sociaux -->
+<div class="socials">
+  <a href="https://linkedin.com/in/ton-profil" target="_blank" class="social-link">
+    <i class="fab fa-linkedin"></i>
+  </a>
+  <a href="https://github.com/ton-profil" target="_blank" class="social-link">
+    <i class="fab fa-github"></i>
+  </a>
+  <a href="mailto:nouwoatikoamvidaniel@email.com" class="social-link">
+    <i class="fas fa-envelope"></i>
+  </a>
+</div>
+</section>
+
+    <!-- SECTION À PROPOS -->
+    <section id="about" class="fade-in">
+  <h2>À propos de <span class="accent">moi</span></h2>
+  <p>
+    Diplômé en Systèmes, Réseaux & Sécurité Informatique à ESGIS, Lomé.
+    Passionné par l'administration des réseaux, la cybersécurité et les infrastructures systèmes.
+  </p>
+  <p style="margin-top: 1rem;">
+    Rigoureux, curieux et toujours en apprentissage, je cherche à mettre mes compétences
+    au service d'une équipe technique ambitieuse.
+  </p>
+</section>
+
+    <!-- SECTION PROJETS -->
+    <section id="projets" class="fade-in">
+  <h2>Mes <span class="accent">Projets</span></h2>
+
+  <<div class="projets-grid">
+
+  <div class="projet-card">
+    <div class="projet-icon">🔒</div>
+    <h3>Projets à venir</h3>
+    <p>Cette section sera mise à jour avec mes réalisations prochainement.</p>
+    <div class="tags">
+      <span class="tag">Réseaux</span>
+      <span class="tag">Sécurité</span>
+      <span class="tag">Systèmes</span>
+    </div>
+  </div>
+
+</div>
+
+    <div class="projet-card">
+      <div class="projet-icon">🔒</div>
+      <h3>Projet 2 — Titre</h3>
+      <p>Description courte de ce que tu as fait et les technologies utilisées.</p>
+      <div class="tags">
+        <span class="tag">Linux</span>
+        <span class="tag">Administration</span>
+      </div>
+    </div>
+
+    <div class="projet-card">
+      <div class="projet-icon">⚙️</div>
+      <h3>Projet 3 — Titre</h3>
+      <p>Description courte de ce que tu as fait et les technologies utilisées.</p>
+      <div class="tags">
+        <span class="tag">Systèmes</span>
+        <span class="tag">Virtualisation</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    <!-- SECTION CONTACT -->
+<section id="contact" class="fade-in">
+  <h2>Contactez-moi</h2>
+  <p style="color:#aaa; margin-bottom: 2rem;">
+    Tu as une opportunité ou une question ? Écris-moi directement.
+  </p>
+
+  <form action="https://formspree.io/f/xdabpwrv" method="POST">
+
+    <div class="form-group">
+      <label for="nom">Nom complet</label>
+      <input type="text" id="nom" name="nom" placeholder="Votre nom" required />
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="votre@email.com" required />
+    </div>
+
+    <div class="form-group">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+    </div>
+
+    <button type="submit">Envoyer le message</button>
+
+  </form>
+</section>
+
+   <footer>
+  <div class="footer-socials">
+    <a href="https://www.linkedin.com/in/koamivi-daniel-nouwoati-b889a0360/" target="_blank" class="social-link">
+      <i class="fab fa-linkedin"></i>
+    </a>
+    <a href="https://github.com/ashdanilo" target="_blank" class="social-link">
+      <i class="fab fa-github"></i>
+    </a>
+    <a href="mailto:nouwoatikoamvidaniel@email.com" class="social-link">
+      <i class="fas fa-envelope"></i>
+    </a>
+  </div>
+  <p>© 2025 Daniel Djidoula. Tous droits réservés.</p>
+</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
